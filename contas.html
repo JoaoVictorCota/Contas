@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PREMIUM STREAM • Contas Exclusivas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;700&display=swap');
+
+        body {
+            font-family: 'Manrope', 'Inter', sans-serif;
+            background: linear-gradient(135deg, #05050f 0%, #0a0a1e 100%);
+            color: #d1d5db;
+            min-height: 100vh;
+        }
+
+        .neo-card {
+            background: linear-gradient(145deg, #0f0f1f, #0a0a18);
+            border-radius: 1.5rem;
+            border: 1px solid rgba(100, 116, 139, 0.15);
+            box-shadow: 
+                inset 0 4px 12px rgba(0,0,0,0.6),
+                0 8px 32px rgba(0,0,0,0.5);
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            overflow: hidden;
+        }
+
+        .neo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 
+                inset 0 4px 16px rgba(0,0,0,0.7),
+                0 25px 60px rgba(0,0,0,0.6),
+                0 0 0 1px rgba(99, 102, 241, 0.12);
+        }
+
+        .logo-wrap {
+            height: 170px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            background: linear-gradient(to bottom, rgba(30,30,60,0.3), transparent);
+        }
+
+        .logo-img {
+            max-height: 85%;
+            max-width: 85%;
+            filter: brightness(1.1);
+            transition: all 0.4s ease;
+        }
+
+        .neo-card:hover .logo-img {
+            filter: brightness(1.25);
+            transform: scale(1.06);
+        }
+
+        .main-title {
+            font-size: clamp(3.8rem, 10vw, 8rem);
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            background: linear-gradient(90deg, #c7d2fe, #a5b4fc, #c7d2fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-badge {
+            background: rgba(30, 30, 60, 0.5);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 999px;
+            padding: 0.8rem 1.6rem;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="py-20 px-6 sm:px-10 md:px-16 lg:px-24">
+
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Header -->
+        <div class="text-center mb-24">
+            <h1 class="main-title font-black leading-none mb-8">
+                Premium Streaming
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
+                Contas compartilhadas • 4K HDR • Sem anúncios • Acesso imediato e seguro
+            </p>
+
+            <div class="mt-12 flex justify-center">
+                <div class="contact-badge flex items-center gap-3 text-indigo-300">
+                    <i class="fa-solid fa-phone text-lg"></i>
+                    <span>31 98914-8472</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 lg:gap-10">
+
+            <!-- Netflix -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <img src="https://www.edigitalagency.com.au/wp-content/uploads/new-Netflix-logo-red-png.png" 
+                         alt="Netflix" class="logo-img">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Netflix</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Originais premiados • Downloads offline<br>4 perfis simultâneos • 4K HDR
+                    </p>
+                </div>
+            </div>
+
+            <!-- Prime Video -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <img src="https://speedwaydigest.com/wp-content/uploads/2024/05/Amazon-Prime-Logo.png" 
+                         alt="Prime Video" class="logo-img">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Prime Video</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Amazon Originals • Canais extras<br>4K UHD • Downloads ilimitados
+                    </p>
+                </div>
+            </div>
+
+            <!-- Disney+ -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <img src="https://download.logo.wine/logo/Disney%2B/Disney%2B-Logo.wine.png" 
+                         alt="Disney+" class="logo-img">
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Disney+</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Marvel • Star Wars • Pixar<br>National Geographic • 4K HDR
+                    </p>
+                </div>
+            </div>
+
+            <!-- Max -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <div class="text-8xl md:text-9xl font-black text-purple-400 tracking-tight">MAX</div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Max (HBO)</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Séries HBO • DC • Warner Bros<br>Filmes premium • Sem anúncios
+                    </p>
+                </div>
+            </div>
+
+            <!-- Globoplay -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <div class="text-9xl font-black text-red-500 tracking-tighter">G</div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Globoplay</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Novelas brasileiras • Séries nacionais<br>Canais ao vivo • Esportes
+                    </p>
+                </div>
+            </div>
+
+            <!-- Paramount+ -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <div class="text-9xl font-black text-blue-500 tracking-tighter">P+</div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Paramount+</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Star Trek • Yellowstone<br>Filmes Paramount • Séries premium
+                    </p>
+                </div>
+            </div>
+
+            <!-- Apple TV+ -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <i class="fa-brands fa-apple text-9xl text-gray-300"></i>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Apple TV+</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Originais Apple • 4K Dolby Vision<br>Produções de alto nível
+                    </p>
+                </div>
+            </div>
+
+            <!-- Crunchyroll -->
+            <div class="neo-card">
+                <div class="logo-wrap">
+                    <div class="text-9xl font-black text-orange-500 tracking-tighter">CR</div>
+                </div>
+                <div class="p-8 text-center">
+                    <h3 class="text-3xl font-bold text-white mb-4">Crunchyroll</h3>
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Animes simulcast • Dublado/Legendado<br>Comunidade e mangá
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-24 text-gray-500 text-sm">
+            Contas compartilhadas (planos familiares) • Atualizadas diariamente • Suporte dedicado<br>
+            Pagamento Pix ou cartão • Contato: 31 98914-8472
+        </div>
+
+    </div>
+
+</body>
+</html>
